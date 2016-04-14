@@ -11,7 +11,7 @@ Podem trobar més informació de SISTRA classificada en els següents punts:<br>
 * [[Comitè del Producte]]
 * [[Desenvolupadors]]
 * [[Instal·lació]]
-* [Referències]
+* [[Referències]]
 
 
 <table border=0 style="width:100%;text-align:center">
