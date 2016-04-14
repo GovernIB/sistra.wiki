@@ -2,11 +2,11 @@
 
 
 SISTRA és una plataforma de tramitació i notificació telemàtica. Per obtenir una idea del que és SISTRA es pot llegir els següent articles disponibles en la web de l'Ibit: [ROLSAC,SISTRA i HELIUM](http://blog.ibit.org/?p=5518) i [SISTRA: La porta electrònica de les administracions](http://blog.ibit.org/?p=5518).<br/>
-SISTRA forma part del que s'ha anomenat el KitAnibal format pel següent conjunt de productes informàtics: [ROLSAC](http://sourceforge.net/apps/mediawiki/rolsac/), [SISTRA](http://sourceforge.net/apps/mediawiki/sistra/), [HELIUM](http://sourceforge.net/apps/mediawiki/gehelium), [REGISTRE](http://sourceforge.net/apps/mediawiki/registre/) i [IB-KEY](http://sourceforge.net/apps/mediawiki/ibkey/).<br>
+SISTRA forma part del que s'ha anomenat el KitAnibal format pel següent conjunt de productes informàtics: [ROLSAC](https://github.com/GovernIB/rolsac/), [SISTRA](https://github.com/GovernIB/sistra/), [HELIUM](https://github.com/GovernIB/helium), [REGISTRE](https://github.com/GovernIB/registre/) i [IB-KEY](http://sourceforge.net/apps/mediawiki/ibkey/).<br>
 
 Podem trobar més informació de SISTRA classificada en els següents punts:<br>
 
-* [Introducció]
+* [[Introducció]]
 * [Documentació]
 * [Captures de Pantalla]
 * <a href="http://sourceforge.net/apps/mantisbt/sistra/roadmap_page.php" target="_blank">Full de Ruta (Roadmap)</a>
