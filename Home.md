@@ -7,11 +7,8 @@ SISTRA forma part del que s'ha anomenat el KitAnibal format pel següent conjunt
 Podem trobar més informació de SISTRA classificada en els següents punts:<br>
 
 * [[Introducció]]
-* [Documentació]
-* [Captures de Pantalla]
-* <a href="http://sourceforge.net/apps/mantisbt/sistra/roadmap_page.php" target="_blank">Full de Ruta (Roadmap)</a>
-* <a href="http://sourceforge.net/projects/sistra/forums/forum/1102607 target="_blank">FAQ</a>
-* [Comitè del Producte]
+* [[Documentació]]
+* [[Comitè del Producte]]
 * [Desenvolupadors]
 * [Instal·lació]
 * [Referències]
