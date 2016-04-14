@@ -1,4 +1,4 @@
-[Home]
+[[Home]]
 
 Manuals d'usuari
 ================
