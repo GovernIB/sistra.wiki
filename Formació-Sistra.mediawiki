@@ -20,6 +20,8 @@
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINGESTDOC.pdf">Plugin de gestión documental</a></li>
 	    </ul>
 
+
+
 	    <p><h1>Ficheros de trámite test de registro</h1>A continuacion se muestran los enlaces para la descarga de los XMLs de SISTRA y FORMS correspondientes al trámite test de registro:</p>
 	    <ul>
 	    	<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/Guia_importacion_tramite.pdf" download="Guia_importacion_tramite.pdf">Guia de importación de trámite</a></li>
@@ -32,9 +34,14 @@
 	    	<li><a href="http://caibter.indra.es/sistrafront/protected/init.do?language=es&modelo=AP0044REBO&version=1" target="_blank">Trámite SISTRA - Reserva de boyas (es)</a></li>
 	    	<li><a href="http://caibter.indra.es/sistrafront/protected/init.do?language=ca&modelo=AP0044REBO&version=1" target="_blank">Trámite SISTRA - Reserva de boyas (ca)</a></li>	    	
 	    </ul>
+
+
 	    <p><h1>Dominios</h1></p>
 	    <ul>
-            <li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/SISTRA_Dominio_script1.txt" target="_blank">SISTRA_Dominio_script1.txt</a></li>    	
+            <li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/SISTRA_Dominio_script1.txt" target="_blank">SISTRA_Dominio_script1.txt</a></li>
+
+
+
 	    </ul>
 		<p><h1>Scripts ejemplo</h1></p>
 	    <ul>
@@ -53,10 +60,10 @@
 	    	
 	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/Tramite_test.rar">Trámite Test</a></li>
 	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/jre-1_5_0_22-windows-i586-p.exe">JRE 1.5.0_22</a></li>
-	    	<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/jdk-7u71-windows-x64.exe">JDK 1.7u71</a></li>
-	    	<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/OracleXEUniv.exe">Oracle XE 10g</a></li>	
+	    	<li><a href="https://sourceforge.net/projects/sistra/files/sistra-3.1/install_binaries/jdk-7u71-windows-x64.exe/download">JDK 1.7u71</a></li>
+	    	<li><a href="https://sourceforge.net/projects/sistra/files/sistra-3.1/install_binaries/OracleXEUniv.exe/download">Oracle XE 10g</a></li>	
 	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/ojdbc14.jar">Drivers oracle para compilación SISTRA</a></li>
 	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/SISTRA_INTEGRACION_BO_WS_PLANTILLA_v5.0.rar">Plantilla de integraciones JBoss 3.2.8 (Axis y EJB 2.0)</a></li>
 	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/Plantilla_integracio_CXF.rar">Plantilla de integraciones JBoss 5 (CXF y EJB 3.0)</a></li>
-	    	<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/SoapUI-x32-5.0.0.exe">SoapUI 5.0.0</a></li>  	
+	    	<li><a href="https://sourceforge.net/projects/sistra/files/sistra-3.1/install_binaries/SoapUI-x32-5.0.0.exe/download">SoapUI 5.0.0</a></li>  	
 	    </ul>
