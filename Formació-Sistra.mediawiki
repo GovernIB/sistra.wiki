@@ -28,13 +28,17 @@
 	    	<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/tramite-TS0010REGT-1.xml" download="tramite-TS0010REGT-1.xml">XML a importar en SISTRABACK</a></li>
 	    	<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/form-TS0010REGT.xml" download="form-TS0010REGT.xml">XML a importar en FORMBACK</a></li>
 	    	<li>Plantillas REDOSE: <a href="http://caibter.indra.es/descargas/Formacion_SISTRA/TS0010REGT_ca.pdf" download="TS0010REGT_ca.pdf">[Catalán]</a> <a href="http://caibter.indra.es/descargas/Formacion_SISTRA/TS0010REGT_es.pdf" download="TS0010REGT_es.pdf">[Castellano]</a></li>
+
+
+<!--
+
 	    </ul>
 		<p><h1>Trámite SGIRR - Reserva de boyas</h1></p>
 	    <ul>
 	    	<li><a href="http://caibter.indra.es/sistrafront/protected/init.do?language=es&modelo=AP0044REBO&version=1" target="_blank">Trámite SISTRA - Reserva de boyas (es)</a></li>
 	    	<li><a href="http://caibter.indra.es/sistrafront/protected/init.do?language=ca&modelo=AP0044REBO&version=1" target="_blank">Trámite SISTRA - Reserva de boyas (ca)</a></li>	    	
 	    </ul>
-
+-->
 
 	    <p><h1>Dominios</h1></p>
 	    <ul>
