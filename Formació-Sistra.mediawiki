@@ -13,14 +13,13 @@
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINLOGIN.pdf">Plugin de login</a></li>
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINREGISTRO.pdf">Plugin de registro</a></li>
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINPAGOS.pdf">Plugin de pagos</a></li>
-			<li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/PLUGINPAGOTPV.pdf">Plugin de pagos TPV de La Caixa</a></li>
+<!-- http://caibter.indra.es/descargas/Formacion_SISTRA/PLUGINPAGOTPV.pdf  -->
+			<li><a href="https://raw.githubusercontent.com/GovernIB/sistra-plugins/sistra-plugins-3.1/doc/pdf/CAIB-PLUGINPAGOTPV.pdf">Plugin de pagos TPV de La Caixa</a></li>
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINSMS.pdf">Plugin de SMS</a></li>
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINAUTEX.pdf">Plugin de autenticación explícita</a></li>
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINCUSTODIA.pdf">Plugin de custodia</a></li>
 			<li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-PLUGINGESTDOC.pdf">Plugin de gestión documental</a></li>
 	    </ul>
-
-
 
 	    <p><h1>Ficheros de trámite test de registro</h1>A continuacion se muestran los enlaces para la descarga de los XMLs de SISTRA y FORMS correspondientes al trámite test de registro:</p>
 	    <ul>
