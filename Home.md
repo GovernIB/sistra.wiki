@@ -16,7 +16,7 @@ Podem trobar més informació de SISTRA classificada en els següents punts:<br>
 
 
 <table border=0 style="width:100%;text-align:center">
-<tr><td align="center" style="text-align:center"> <a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Home/attachment/PuigSistra.jpg"><img src="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Home/attachment/PuigSistra_Thumb.jpg" alt="Puig Sistra"></a><br>
+<tr><td align="center" style="text-align:center"> <a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Home/attachment/PuigSistra.jpg"><img src="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Home/attachment/PuigSistra_Thumb.jpg" alt="Puig Sistra"></a><br>
 <a href="http://ca.wikipedia.org/wiki/Puig_Sistra" target="_blank">Puig Sistra</a> - Autor  <a href="http://marcbota.blogspot.com/2011/10/puig-sistra-i-puig-de-les-agudes.html"> Marc Bota </a>
 </td></tr></table>
 

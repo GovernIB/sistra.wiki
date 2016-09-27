@@ -35,4 +35,4 @@ Característiques principals
 Esquema General
 ===============
 
-[[https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Introducci%C3%B3/attachment/Esquema_general_plataforma.jpg]]
+[[https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Introducci%C3%B3/attachment/Esquema_general_plataforma.jpg]]

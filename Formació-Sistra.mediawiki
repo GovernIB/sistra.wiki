@@ -58,15 +58,15 @@
 		<h1>Software de referencia</h1>
 	    <ul>
 
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/jboss-3.2.8-mock_Formacion.rar">JBOSS 3.2.8</a></li>
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/postgresql-9.3-1102.jdbc3.jar">Driver Postgresql para Jboss</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/jboss-3.2.8-mock_Formacion.rar">JBOSS 3.2.8</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/postgresql-9.3-1102.jdbc3.jar">Driver Postgresql para Jboss</a></li>
 	    	
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/Tramite_test.rar">Trámite Test</a></li>
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/jre-1_5_0_22-windows-i586-p.exe">JRE 1.5.0_22</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/Tramite_test.rar">Trámite Test</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/jre-1_5_0_22-windows-i586-p.exe">JRE 1.5.0_22</a></li>
 	    	<li><a href="https://sourceforge.net/projects/sistra/files/sistra-3.1/install_binaries/jdk-7u71-windows-x64.exe/download">JDK 1.7u71</a></li>
 	    	<li><a href="https://sourceforge.net/projects/sistra/files/sistra-3.1/install_binaries/OracleXEUniv.exe/download">Oracle XE 10g</a></li>	
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/ojdbc14.jar">Drivers oracle para compilación SISTRA</a></li>
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/SISTRA_INTEGRACION_BO_WS_PLANTILLA_v5.0.rar">Plantilla de integraciones JBoss 3.2.8 (Axis y EJB 2.0)</a></li>
-	    	<li><a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Formacio-Sistra/Plantilla_integracio_CXF.rar">Plantilla de integraciones JBoss 5 (CXF y EJB 3.0)</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/ojdbc14.jar">Drivers oracle para compilación SISTRA</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/SISTRA_INTEGRACION_BO_WS_PLANTILLA_v5.0.rar">Plantilla de integraciones JBoss 3.2.8 (Axis y EJB 2.0)</a></li>
+	    	<li><a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/Plantilla_integracio_CXF.rar">Plantilla de integraciones JBoss 5 (CXF y EJB 3.0)</a></li>
 	    	<li><a href="https://sourceforge.net/projects/sistra/files/sistra-3.1/install_binaries/SoapUI-x32-5.0.0.exe/download">SoapUI 5.0.0</a></li>  	
 	    </ul>

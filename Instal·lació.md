@@ -6,7 +6,7 @@ La instal·lació de SISTRA fonamentalment es pot realitzar de tres formes difer
 * A partir d'un Binari (.ear)
 * Compilant el codi font
 
-Màquina Virtual XXX
+Màquina Virtual
 ===============
 <table border=0>
 <tr>
