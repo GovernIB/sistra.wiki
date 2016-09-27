@@ -6,7 +6,7 @@ La instal·lació de SISTRA fonamentalment es pot realitzar de tres formes difer
 * A partir d'un Binari (.ear)
 * Compilant el codi font
 
-Màquina Virtual 
+Màquina Virtual XXX
 ===============
 <table border=0>
 <tr>
@@ -15,7 +15,7 @@ En aquest cas, ja és una instal·lació completa de SISTRA realitzada en una <a
 Podeu trobar aquestes màquines virtual en la <a href="https://github.com/GovernIB/sistra/releases">zona de releases de Sistra</a> en la següent ruta /sistra-x.y/sistra-x.y.z/vmware/slax/. Es molt recomenable llegir el document readme_ca.txt que trobareu en aquest directori ja que aquí s'explica com posar en marxa la màquina virtual.
 </td>
 <td>
-<a href="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual.png" target="_blank"><img src="https://github.com/GovernIB/sistra/raw/binaris/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual_Thumb.png"/></a>
+<a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual.png" target="_blank"><img src="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Instal%C2%B7laci%C3%B3/attachment/ScreenShot_Maquina_Virtual_Thumb.png"/></a>
 </td>
 </tr>
 </table>
