@@ -1,7 +1,7 @@
 <p><h1 class="encabezado">Documentación SISTRA</h1> A continuación se presentan los enlaces de descarga de documentación de SISTRA:</p>
 	<ul>
 	        <li><a href="http://caibter.indra.es/descargas/Formacion_SISTRA/CAIB/Introduccion_SISTRA.pdf">Introducción SISTRA</a></li>
-			<li>Módulo Manual de Gestión de Expedientes: <a href="http://caibter.indra.es/descargas/Formacion_SISTRA/DGIDT_SISTRA_BTE_ModulGestioExpedients.pdf">[Catalán]</a> <a href="http://caibter.indra.es/descargas/Formacion_SISTRA/DGIDT_SISTRA_BTE_ModuloGestionExpedientes.pdf">[Castellano]</a></li>
+			<li>Módulo Manual de Gestión de Expedientes: <a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/DGIDT_SISTRA_BTE_ModulGestioExpedients.pdf">[Catalán]</a> <a href="https://github.com/GovernIB/maven/raw/binaris/sistra/wiki_Attachments/Formacio-Sistra/DGIDT_SISTRA_BTE_ModuloGestionExpedientes.pdf">[Castellano]</a></li>
 	        <li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-DISE%C3%91OTRAMITES.pdf">Desarrollo de trámites</a></li>
 	        <li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/FORM_ManualBackOffice_ROL.pdf">Gestor de formularios (FORMS)</a></li>
 	        <li><a href="https://github.com/GovernIB/sistra/tree/sistra-3.1/doc/pdf/SISTRA-ARQUITECTURA.pdf">Arquitectura de SISTRA</a></li>
